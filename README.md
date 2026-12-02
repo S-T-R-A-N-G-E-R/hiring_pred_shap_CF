@@ -5,6 +5,8 @@
 
 > Predict job candidate hiring outcomes with ML-powered insights and personalized improvement suggestions
 
+**Publication:** this repository is the code for Roy S., Das R., Misra B., Das N., Desai L.R., Hemanth K.S. "AI-Guided Candidature Enhancement: A Counterfactual and Interpretability Framework for Recruitment Decisions." *Data Science & Security, IDSCS 2025*, LNNS Vol. 1947, Springer. [doi:10.1007/978-3-032-24360-7_4](https://doi.org/10.1007/978-3-032-24360-7_4)
+
 ## 📋 Table of Contents
 - [Overview](#-overview)
 - [Features](#-features)
